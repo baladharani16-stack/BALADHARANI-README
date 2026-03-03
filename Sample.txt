@@ -1,0 +1,12 @@
+This repository is created to understand:
+- How GitHub works
+- How to create a repository
+- How to upload files
+- Basic version control concepts
+
+Through this activity, I learned the importance of Git and GitHub in software development.
+Git helps track changes, and GitHub helps in collaboration and project management.
+
+I will continue using GitHub for my academic projects and future internships.
+
+Thank you!...
